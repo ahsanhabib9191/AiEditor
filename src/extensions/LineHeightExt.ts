@@ -40,10 +40,6 @@ export const LineHeightExt = Extension.create<LineHeightOptions>({
                         parseHTML: (element) =>
                             element.style.lineHeight || this.options.defaultHeight,
                         renderHTML: (attributes) => {
-                            if (attributes.lineHeight === this.options.defaultHeight) {
-                                return {};
-                            }
-
                             return {style: `line-height: ${attributes.lineHeight}`};
                         },
                     },
